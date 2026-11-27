@@ -1,0 +1,163 @@
+/* ===== Adult Census Income Dashboard — Light Theme ========================= */
+
+/* --- Global ---------------------------------------------------------------- */
+html, body, [class*="css"] {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* --- Main page background -------------------------------------------------- */
+.stApp {
+    background-color: #f7f9fc;
+}
+
+/* --- Sidebar --------------------------------------------------------------- */
+section[data-testid="stSidebar"] {
+    background-color: #1a3a5c;
+    color: #ffffff;
+}
+section[data-testid="stSidebar"] * {
+    color: #e8edf3 !important;
+}
+section[data-testid="stSidebar"] .stSelectbox label,
+section[data-testid="stSidebar"] .stRadio label {
+    color: #cbd5e1 !important;
+}
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: #ffffff !important;
+}
+
+/* --- Main header ----------------------------------------------------------- */
+.dash-header {
+    background: linear-gradient(135deg, #1a3a5c 0%, #2563a8 100%);
+    border-radius: 12px;
+    padding: 28px 32px 24px 32px;
+    margin-bottom: 24px;
+    color: white;
+}
+.dash-header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+    color: white;
+}
+.dash-header p {
+    font-size: 0.95rem;
+    color: #c8d8ea;
+    margin: 0;
+}
+
+/* --- KPI cards ------------------------------------------------------------- */
+.kpi-row {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+.kpi-card {
+    background: white;
+    border-radius: 10px;
+    padding: 18px 14px 16px 14px;
+    text-align: center;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    transition: box-shadow 0.2s;
+    flex: 1 1 0;
+    min-width: 0;          /* allow flex children to shrink */
+    min-height: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.kpi-card:hover {
+    box-shadow: 0 4px 12px rgba(37, 99, 168, 0.12);
+}
+.kpi-value {
+    font-size: clamp(1.3rem, 2.2vw, 1.9rem);
+    font-weight: 700;
+    color: #1a3a5c;
+    line-height: 1.2;
+    white-space: nowrap;   /* never wrap the number onto two lines */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+}
+.kpi-label {
+    font-size: clamp(0.68rem, 1vw, 0.78rem);
+    color: #64748b;
+    margin-top: 5px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    line-height: 1.3;
+    word-break: break-word;
+}
+.kpi-icon {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+    line-height: 1;
+}
+
+/* --- Section headings ------------------------------------------------------ */
+.section-title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #1a3a5c;
+    border-left: 4px solid #2563a8;
+    padding-left: 10px;
+    margin: 24px 0 12px 0;
+}
+
+/* --- Info boxes ------------------------------------------------------------ */
+.info-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 10px 0;
+    font-size: 0.9rem;
+    color: #1e3a5f;
+}
+.warn-box {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 10px 0;
+    font-size: 0.9rem;
+    color: #78350f;
+}
+.success-box {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 10px 0;
+    font-size: 0.9rem;
+    color: #14532d;
+}
+
+/* --- Stage badges ---------------------------------------------------------- */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    margin: 2px;
+}
+.badge-blue   { background:#dbeafe; color:#1e40af; }
+.badge-green  { background:#dcfce7; color:#15803d; }
+.badge-orange { background:#ffedd5; color:#c2410c; }
+
+/* --- Dataframe ------------------------------------------------------------- */
+.stDataFrame { border-radius: 8px; overflow: hidden; }
+
+/* --- Metric override ------------------------------------------------------- */
+[data-testid="stMetric"] {
+    background: white;
+    border-radius: 10px;
+    padding: 14px 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
